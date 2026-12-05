@@ -1,0 +1,21 @@
+as_of_date,feature,psi,level
+2026-12-04,demand_rolling_mean_28,0.16323505075760142,à surveiller
+2026-12-04,demand_rolling_std_28,0.0643833163732731,stable
+2026-12-04,stock_cover_days,0.05678003630921225,stable
+2026-12-04,stock_as_of,0.05003876336863915,stable
+2026-12-04,mean7_over_mean28,0.045704573033441026,stable
+2026-12-04,cv_28,0.04200548218096186,stable
+2026-12-04,incoming_qty_known_as_of,0.029143429646841888,stable
+2026-12-04,demand_rolling_mean_7,0.02111283835747439,stable
+2026-12-04,lost_sales_rolling_7,0.015847677652837476,stable
+2026-12-04,promo_days_next_7,0.01465135318612402,stable
+2026-12-04,incoming_cover_days,0.011470274055868625,stable
+2026-12-04,demand_lag_28,0.010993997445244551,stable
+2026-12-04,promo_max_discount_next_7,0.00769081051202735,stable
+2026-12-04,promotion_active,0.00726164923281452,stable
+2026-12-04,discount_pct,0.00726164923281452,stable
+2026-12-04,demand_lag_7,0.005779689821103998,stable
+2026-12-04,demand_lag_14,0.005293174487605306,stable
+2026-12-04,demand_lag_1,0.00479023222866398,stable
+2026-12-04,price_as_of,0.0,stable
+2026-12-04,supplier_lead_time_known_as_of,0.0,stable
